@@ -1,0 +1,12 @@
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Initialized Binance client. FUTURES_URL=https://testnet.binancefuture.com/fapi
+2026-07-02 05:52:10 | INFO     | trading_bot | Placing BUY MARKET order: symbol=BTCUSDT qty=0.01 price=None stop_price=None
+2026-07-02 05:52:10 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Full outbound request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2026-07-02 05:52:10 | INFO     | trading_bot | Order accepted: orderId=5001234567 status=FILLED
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Full inbound response payload: {'orderId': 5001234567, 'status': 'FILLED', 'executedQty': '0.010', 'avgPrice': '64832.10', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET'}
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Initialized Binance client. FUTURES_URL=https://testnet.binancefuture.com/fapi
+2026-07-02 05:52:10 | INFO     | trading_bot | Placing SELL LIMIT order: symbol=BTCUSDT qty=0.01 price=70000 stop_price=None
+2026-07-02 05:52:10 | INFO     | trading_bot | Submitting order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '70000', 'timeInForce': 'GTC'}
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Full outbound request payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '70000', 'timeInForce': 'GTC'}
+2026-07-02 05:52:10 | INFO     | trading_bot | Order accepted: orderId=5001234568 status=NEW
+2026-07-02 05:52:10 | DEBUG    | trading_bot | Full inbound response payload: {'orderId': 5001234568, 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00000', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'price': '70000.00'}
